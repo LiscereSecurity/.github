@@ -1,9 +1,8 @@
 <p align="center">
-  <a href="https://liscere.com/"><img src="https://raw.githubusercontent.com/LiscereSecurity/.github/main/profile/banner.png" alt="Liscere, industrial cybersecurity" width="100%"></a>
+  <a href="https://liscere.com/"><img src="https://raw.githubusercontent.com/LiscereSecurity/.github/main/profile/banner.png?v=2" alt="Liscere, industrial cybersecurity" width="100%"></a>
 </p>
 
 <p align="center">
-  <b>Authorised is not always appropriate.</b><br>
   Industrial cybersecurity company based in Poland, working globally.
 </p>
 
@@ -20,7 +19,7 @@
 
 ## About Liscere
 
-Liscere protects the systems that run physical processes: the controllers, operator stations and networks behind water treatment, energy, manufacturing and transport. We assess and secure OT environments, build automation that is secure from the first line of code, and publish the research behind our work, with the evidence attached.
+Liscere protects the systems that run physical processes: the controllers, operator stations and networks behind critical infrastructure and industrial plants. We assess and secure OT environments, build automation that is secure from the first line of code, and publish the research behind our work, with the evidence attached.
 
 We work with plant operators, utilities, machine builders, integrators and the suppliers that serve them, in Europe and beyond.
 
